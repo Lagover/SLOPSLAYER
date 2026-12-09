@@ -23,7 +23,7 @@ A single-file, 3D third-person wave-survival action prototype built around one i
 
 Every weapon has a hidden, per-weapon damage curve over its life. The player never sees a damage or durability number, only one cue per hit: **tighten** (hit harder than the last hit on that side), **loosen** (softer), or **neutral**. Total damage over a weapon's life stays in the normal range; only *when* the damage arrives changes.
 
-This README is for programmers and LLMs picking up the codebase. For the design rationale see `combat-break-in-design.md` (rules and numbers) and `combat-break-in-state-of-play.md` (what was learned, direction).
+This README is for programmers and LLMs picking up the codebase.
 
 ---
 
