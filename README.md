@@ -7,7 +7,11 @@ Or play on https://lagover.itch.io/slopslayer
 
 Coded with the free plan of Claude Sonnet 5.5 and Gemini Hydrogen 4.
 
+
+
 ---
+
+
 
 More details to edit:
 
@@ -36,16 +40,6 @@ This README is for programmers and LLMs picking up the codebase. For the design 
 | **Tested with** | Chromium (incl. headless with SwiftShader), three.js r149 build |
 
 ---
-
-## Running it
-
-```bash
-# 1. put three.min.js next to index.html (not bundled; r149-era build works)
-npm install three@0.149.0 && cp node_modules/three/build/three.min.js .
-
-# 2. serve or just open
-python3 -m http.server 8000     # then open http://localhost:8000/index.html
-```
 
 The title screen runs an attract-mode **bot** that plays the game live behind the menu. Press the start/confirm input to play yourself.
 
